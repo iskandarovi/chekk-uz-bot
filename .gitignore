@@ -1,0 +1,5 @@
+.env
+receipts.db
+receipts.db-shm
+receipts.db-wal
+*.log
